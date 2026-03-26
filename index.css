@@ -1,3 +1,109 @@
-#IMknap{
-    
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fb;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  padding: 24px 12px;
+}
+
+.program-list {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.program-list li {
+  margin: 0;
+}
+
+.program-list button {
+  padding: 10px 16px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.program-list button:hover,
+.program-list button.active {
+  background: #2f74c0;
+  color: #fff;
+  border-color: #2f74c0;
+}
+
+.program-detail {
+  max-width: 860px;
+  margin: 20px auto;
+  padding: 0 12px 24px;
+}
+
+.card {
+  border: 1px solid #e0e4ea;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(15, 25, 40, 0.08);
+}
+
+.card img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.info {
+  padding: 16px;
+}
+
+.info h3 {
+  margin: 0 0 8px;
+}
+
+.info p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.gallery-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  gap: 10px;
+  background: #f3f5f8;
+  border-top: 1px solid #e0e4ea;
+}
+
+.gallery-controls button {
+  border: 1px solid #999;
+  background: #fff;
+  color: #333;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.gallery-controls button:hover {
+  background: #2f74c0;
+  color: #fff;
+  border-color: #2f74c0;
+}
+
+#image-counter {
+  font-weight: 600;
 }

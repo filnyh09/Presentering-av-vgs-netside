@@ -2,10 +2,35 @@
 <html>
     <head>
         <meta charset="UTF-8">
+        <link rel="stylesheet" href="index.css">
+        <script src="index.js" defer></script>
         <title>vgs presentasjon</title>
     </head>
     <body>
-        <button ="IMknap">IM</button>
+        <h1>Gjennestad VGS</h1>
 
+        <nav>
+            <ul class="program-list">
+                <li><button data-program="im">Informasjonsteknologi (IM)</button></li>
+                <li><button data-program="helse">Helse og oppvekst</button></li>
+                <li><button data-program="salg">Salg og service</button></li>
+            </ul>
+        </nav>
+
+        <section id="program-detail" class="program-detail">
+            <h2>Velg en linje for å se bilder</h2>
+            <div class="card" id="program-card">
+                <img id="program-image" src="https://via.placeholder.com/600x350?text=Velg+en+linje" alt="Program bilde">
+                <div class="gallery-controls">
+                    <button id="prev-image" aria-label="Forrige bilde">← Forrige</button>
+                    <span id="image-counter">0 / 0</span>
+                    <button id="next-image" aria-label="Neste bilde">Neste →</button>
+                </div>
+                <div class="info">
+                    <h3 id="program-title">Ingen valgt</h3>
+                    <p id="program-description">Trykk en knapp over for å vise informasjon og bilder for en linje.</p>
+                </div>
+            </div>
+        </section>
     </body>
 </html>
